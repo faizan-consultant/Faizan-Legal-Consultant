@@ -1,0 +1,6 @@
+{
+  "name": "Faizan Legal Consultant",
+  "description": "Professional Legal, Tax & Business Consultancy in Pakistan providing NTN registration, income tax filing, sales tax returns, company formation, trademark, and legal compliance solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
